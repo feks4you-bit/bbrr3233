@@ -1,0 +1,4 @@
+target/
+lic_private.key
+*.app
+*.zip
